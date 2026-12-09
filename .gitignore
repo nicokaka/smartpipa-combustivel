@@ -1,0 +1,27 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Env & Secrets
+.env
+.env.*
+!.env.example
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Python / SQL local reference tools (if used during calculation modeling)
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.db
